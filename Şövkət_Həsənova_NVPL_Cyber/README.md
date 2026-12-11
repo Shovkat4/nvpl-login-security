@@ -54,11 +54,11 @@ row = conn.execute(
 ).fetchone()
 ```
 
-**Sübut:** **Sübut:**
+**Sübut:** 
 
 ![SQLi giriş](screenshots/01a_sqli_input.png)
 
-![SQLi nəticə](screenshots/01b_sqli_bypass.png).
+![SQLi nəticə](screenshots/01b_sqli_bypass.png)
 
 ### 2.2 Plain-text password storage — High
 
@@ -100,7 +100,7 @@ Zəif versiyada SQL xətası və sorğunun mətni istifadəçiyə qaytarılır. 
 
 **Düzəliş:** Secure versiya istifadəçiyə ümumi xəta mesajı göstərir, texniki detalı isə server loguna yazır.
 
-**Sübut:** !![Verbose error giriş](screenshots/05a_verbose_error_input.png)
+**Sübut:** ![Verbose error giriş](screenshots/05a_verbose_error_input.png)
 
 ![Verbose error nəticə](screenshots/05b_verbose_error.png) .
 
