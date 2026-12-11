@@ -79,7 +79,7 @@ Zəif versiyada uğursuz giriş cəhdlərinin sayı məhdudlaşdırılmır. `bru
 - Eyni IP-dən bütün username-lər üzrə maksimum 30 uğursuz cəhd.
 - Limit keçildikdə HTTP `429` qaytarılır.
 
-**Sübut:** **Sübut:**
+**Sübut:**
 
 ![Rate limit yoxlaması](screenshots/03_no_rate_limit.png).
 
@@ -102,7 +102,7 @@ Zəif versiyada SQL xətası və sorğunun mətni istifadəçiyə qaytarılır. 
 
 **Sübut:** ![Verbose error giriş](screenshots/05a_verbose_error_input.png)
 
-![Verbose error nəticə](screenshots/05b_verbose_error.png) .
+![Verbose error nəticə](screenshots/05b_verbose_error.png) 
 
 ### 2.6 Session manipulation — Critical
 
