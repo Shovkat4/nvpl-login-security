@@ -68,7 +68,7 @@ Zəif versiyanın `users` cədvəlində şifrələr açıq mətn şəklində sax
 
 **Sübut:**
 
-![Plain-text şifrələr](screenshots/02_plaintext_db.png).
+![Plain-text şifrələr](screenshots/02_plaintext_db.png)
 
 ### 2.3 Brute-force / Missing rate limiting — Medium
 
@@ -81,7 +81,7 @@ Zəif versiyada uğursuz giriş cəhdlərinin sayı məhdudlaşdırılmır. `bru
 
 **Sübut:**
 
-![Rate limit yoxlaması](screenshots/03_no_rate_limit.png).
+![Rate limit yoxlaması](screenshots/03_no_rate_limit.png)
 
 ### 2.4 Insecure cookie configuration — Medium
 
