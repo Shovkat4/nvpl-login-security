@@ -66,7 +66,7 @@ Zəif versiyanın `users` cədvəlində şifrələr açıq mətn şəklində sax
 
 **Düzəliş:** Secure versiya şifrələri bcrypt ilə hash edir və giriş zamanı `bcrypt.checkpw()` ilə yoxlayır. Hash-lər üçün hər istifadəçiyə ayrıca salt yaradılır.
 
-**Sübut:** **Sübut:**
+**Sübut:**
 
 ![Plain-text şifrələr](screenshots/02_plaintext_db.png).
 
