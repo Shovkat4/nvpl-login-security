@@ -54,7 +54,11 @@ row = conn.execute(
 ).fetchone()
 ```
 
-**Sübut:** `screenshots/01a_sqli_input.png`, `screenshots/01b_sqli_bypass.png`.
+**Sübut:** **Sübut:**
+
+![SQLi giriş](screenshots/01a_sqli_input.png)
+
+![SQLi nəticə](screenshots/01b_sqli_bypass.png).
 
 ### 2.2 Plain-text password storage — High
 
@@ -62,7 +66,9 @@ Zəif versiyanın `users` cədvəlində şifrələr açıq mətn şəklində sax
 
 **Düzəliş:** Secure versiya şifrələri bcrypt ilə hash edir və giriş zamanı `bcrypt.checkpw()` ilə yoxlayır. Hash-lər üçün hər istifadəçiyə ayrıca salt yaradılır.
 
-**Sübut:** `screenshots/02_plaintext_db.png`.
+**Sübut:** **Sübut:**
+
+![Plain-text şifrələr](screenshots/02_plaintext_db.png).
 
 ### 2.3 Brute-force / Missing rate limiting — Medium
 
@@ -73,7 +79,9 @@ Zəif versiyada uğursuz giriş cəhdlərinin sayı məhdudlaşdırılmır. `bru
 - Eyni IP-dən bütün username-lər üzrə maksimum 30 uğursuz cəhd.
 - Limit keçildikdə HTTP `429` qaytarılır.
 
-**Sübut:** `screenshots/03_no_rate_limit.png`.
+**Sübut:** **Sübut:**
+
+![Rate limit yoxlaması](screenshots/03_no_rate_limit.png).
 
 ### 2.4 Insecure cookie configuration — Medium
 
@@ -84,7 +92,7 @@ Zəif versiya `session_user` cookie-sini `HttpOnly`, `Secure` və `SameSite` atr
 - `SameSite=Lax`
 - `Secure=True` yalnız HTTPS mühitində aktivləşdirilə bilər (`COOKIE_SECURE=1`).
 
-**Sübut:** `screenshots/04_insecure_cookie.png`.
+**Sübut:** ![Cookie testi](screenshots/04_insecure_cookie.png).
 
 ### 2.5 Verbose error messages — Low
 
@@ -92,7 +100,9 @@ Zəif versiyada SQL xətası və sorğunun mətni istifadəçiyə qaytarılır. 
 
 **Düzəliş:** Secure versiya istifadəçiyə ümumi xəta mesajı göstərir, texniki detalı isə server loguna yazır.
 
-**Sübut:** `screenshots/05a_verbose_error_input.png`, `screenshots/05b_verbose_error.png`.
+**Sübut:** !![Verbose error giriş](screenshots/05a_verbose_error_input.png)
+
+![Verbose error nəticə](screenshots/05b_verbose_error.png) .
 
 ### 2.6 Session manipulation — Critical
 
